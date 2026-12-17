@@ -256,11 +256,13 @@ fetch(url)
 
         function getPosOrder(pos) {
           if (pos === "GK") return 1;
-          if (pos.startsWith("D")) return 2;
-          if (pos.startsWith("M")) return 3;
-          if (pos.startsWith("A")) return 4;
-          if (pos === "ST") return 5;
-          if (pos === "Trn") return 6;
+          if (pos.startsWith("DC")) return 2;
+          if (pos.startsWith("DR")) return 3;
+          if (pos.startsWith("DL")) return 4;
+          if (pos.startsWith("M")) return 5;
+          if (pos.startsWith("A")) return 6;
+          if (pos === "ST") return 7;
+          if (pos === "Trn") return 8;
           return 99;
         }
 
