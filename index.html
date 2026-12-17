@@ -127,7 +127,8 @@
     .left { background-color: #ffe5e5; }
     .extended { background-color: #fff9c4; }
     .signed { background-color: #e6ffe6; }
-
+    .expired { background-color: #c2dfff; }
+    
     .player:hover {
       filter: brightness(0.98);
     }
@@ -285,6 +286,7 @@ fetch(url)
         if (status === "Paliko") div.classList.add("left");
         if (status === "Pratęsta") div.classList.add("extended");
         if (status === "Pasirašė") div.classList.add("signed");
+        if (status === "Pasibaigė") div.classList.add("expired");
 
         div.innerHTML = `
           <div><b>${player["Pozicija"] || ""}</b></div>
